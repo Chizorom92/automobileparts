@@ -1,0 +1,81 @@
+const allproducts = [
+  {
+    id: 1,
+    name: "Alternator",
+    category: "Vehicle Electrical Components",
+    description: " High-quality alternators for reliable vehicle performance.",
+    image: "/images/Alternator.png",
+  },
+  {
+    id: 2,
+    name: "Motorcycle Tyres",
+    category: "Tyres & Wheels",
+    description: "Durable tyres suitable for different motorcycle models.",
+    image: "/images/tyres3.png",
+  },
+  {
+    id: 3,
+    name: "All Kind of Batteries",
+    category: "Electrical Parts",
+    description: "High-quality batteries for reliable power supply.",
+    image: "/images/battery.png",
+  },
+  {
+    id: 4,
+    name: "Break Cleaners",
+    category: "Vehicle Maintenance Products",
+    description: "Quality break cleaner for reliable performance.",
+    image: "/images/Break-Cleaner.png",
+  },
+  {
+    id: 5,
+    name: "Engine Coolants",
+    category: "Engine Oil & Lubricants",
+    description: "High-quality engine coolant for optimal performance.",
+    image: "/images/Engine-Coolant.png",
+  },
+  {
+    id: 6,
+    name: "Ignition Coils",
+    category: "Vehicle Electrical Components",
+    description: "High-quality ignition coils for reliable engine performance.",
+    image: "/images/Ignition-Coils.png",
+  },
+  {
+    id: 7,
+    name: "Radiator Flushs",
+    category: "Vehicle Maintenance Products",
+    description: "High-quality radiator flush for optimal cooling system performance.",
+    image: "/images/Radiator-Flush.png",
+  },
+  {
+    id: 8,
+    name: "Starter Motors",
+    category: "Car & Vehicle Parts",
+    description: "High-quality starter motor for reliable engine starting.",
+    image: "/images/Starter-Motor.png",
+  },
+  {
+    id: 9,
+    name: "Voltage Regulators",
+    category: "Vehicle Electrical Components",
+    description: "High-quality voltage regulator for optimal electrical performance.",
+    image: "/images/Voltage-Regulator.png",
+  },
+  {
+    id: 10,
+    name: "Vehicle Wheels",
+    category: "Tyres & Wheels",
+    description: "Durable, high-quality vehicle wheels available in differnt sizes, designs, adn brands to suit your vehicle.",
+    image: "/images/Wheel-rims-nuts-bolts.png",
+  },
+  {
+    id: 11,
+    name: "Motorcycle Timing Chain",
+    category: "Motorcycle Parts",
+    description: "Ensure smooth engine operation with durable motorcycle timing chains for accurate valve timing, reliable performance and long-lasting engine efficiency. Available for differenct motorcycle models",
+    image: "/images/motorcycle-timing-chain.jpg",
+  },
+];
+
+export default allproducts;

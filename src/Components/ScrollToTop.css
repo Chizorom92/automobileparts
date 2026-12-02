@@ -1,0 +1,34 @@
+
+/* Scroll to top - hidden by default */
+.scroll-to-top {
+  display: none;
+  position: fixed;
+  bottom: 25px;
+  right: 20px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #d8d7d5;
+  color: #080b10;
+  font-size: 28px;
+  font-weight: 800;
+  cursor: pointer;
+  z-index: 9999;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.scroll-to-top:hover {
+  background: #ffc04a;
+  transform: translateY(-4px);
+}
+
+/* Mobile devices only */
+@media (max-width: 768px) {
+  .scroll-to-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

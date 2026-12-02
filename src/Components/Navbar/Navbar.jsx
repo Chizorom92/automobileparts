@@ -1,0 +1,99 @@
+
+import { useState } from "react";
+
+function Navbar({ page, setPage }) {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [activeLink, setActiveLink] = useState(page);
+
+  const selectLink = (event, link, nextPage, section) => {
+    event.preventDefault();
+    setActiveLink(link);
+    setMenuOpen(false);
+    setPage(nextPage);
+
+    window.requestAnimationFrame(() => {
+      if (section) {
+        document.getElementById(section)?.scrollIntoView({ behavior: "smooth" });
+      } else {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    });
+  };
+
+  return (
+    <nav className="navbar">
+      {/* LOGO */}
+      <a
+        href="#home"
+        className="logo"
+        onClick={(event) => selectLink(event, "home", "home", "home")}
+      >
+        <span className="logo-icon">⚙</span>
+
+        <span>
+          <strong>
+            JOHN<span>PRO</span>
+          </strong>
+          <small>MACHINE & MOTOR PARTS</small>
+        </span>
+      </a>
+
+      {/* NAVIGATION */}
+      <div className={`nav-links ${menuOpen ? "active" : ""}`}>
+        <a
+          href="#home"
+          className={activeLink === "home" ? "nav-home" : ""}
+          onClick={(event) => selectLink(event, "home", "home", "home")}
+        >
+          Home
+        </a>
+
+        <a
+          href="#about"
+          className={activeLink === "about" ? "nav-home" : ""}
+          onClick={(event) => selectLink(event, "about", "about")}
+        >
+          About Us
+        </a>
+
+        <a
+          href="#products"
+          className={activeLink === "products" ? "nav-home" : ""}
+          onClick={(event) => selectLink(event, "products", "home", "products") } 
+        >
+          Products
+        </a>
+
+        <a
+          href="#contact"
+          className={activeLink === "contact" ? "nav-home" : ""}
+          onClick={(event) => selectLink(event, "contact", "home", "contact")}
+        >
+          Contact Us
+        </a>
+
+        {/* GET IN TOUCH BUTTON */}
+        <a
+          href="https://wa.me/2348028682900"
+          className="nav-contact-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => setMenuOpen(false)}
+        >
+          Get In Touch <span>↗</span>
+        </a>
+      </div>
+
+      {/* MOBILE MENU */}
+      <button
+        className="menu-toggle"
+        onClick={() => setMenuOpen(!menuOpen)}
+        aria-label="Toggle navigation menu"
+        aria-expanded={menuOpen}
+      >
+        {menuOpen ? "✕" : "☰"}
+      </button>
+    </nav>
+  );
+}
+export default Navbar;
