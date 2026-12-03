@@ -182,3 +182,42 @@
     border-right-color: var(--border);
   }
 }
+
+
+
+/* DARK THEME */
+.app {
+  --bg-primary: #080b10;
+  --bg-secondary: #111720;
+  --bg-card: #151d28;
+  --text-primary: #ffffff;
+  --text-secondary: #b5bdc9;
+  --border-color: #29313d;
+  --accent-color: #e8a323;
+  --navbar-bg: #080b10;
+  --footer-bg: #05080c;
+
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* LIGHT THEME */
+.app.light-theme {
+  --bg-primary: #f5f6f8;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --text-primary: #171b23;
+  --text-secondary: #606b78;
+  --border-color: #e0e4e9;
+  --accent-color: #d99312;
+  --navbar-bg: #ffffff;
+  --footer-bg: #e9edf2;
+}
+
+.app {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+

@@ -1,4 +1,3 @@
-
 import "./Product.css";
 import allproducts from "../../Data/Product";
 
@@ -19,8 +18,8 @@ function Products() {
         <span>OUR COLLECTION</span>
         <h1>Explore Our Products</h1>
         <p>
-          Discover quality machine components, motor parts,
-          engine accessories and equipment solutions.
+          Discover quality machine components, motor parts, engine accessories
+          and equipment solutions.
         </p>
       </div>
 
@@ -32,9 +31,7 @@ function Products() {
             </div>
 
             <div className="product-info">
-              <span className="product-category">
-                {product.category}
-              </span>
+              <span className="product-category">{product.category}</span>
 
               <h3>{product.name}</h3>
 

@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 import "./App.css";
-import "./Components/ScrollToTop.css"
+import "./Components/ScrollToTop.css";
 
 import Footer from "./Components/Footer/Footer";
 import Navbar from "./Components/Navbar/Navbar";
@@ -33,6 +33,23 @@ function App() {
   const [page, setPage] = useState("home");
   const [showScrollTop, setShowScrollTop] = useState(false);
 
+  // Load saved theme or default to dark mode
+  const [theme, setTheme] = useState(() => {
+    return localStorage.getItem("theme") || "dark";
+  });
+
+  // Save selected theme
+  useEffect(() => {
+    localStorage.setItem("theme", theme);
+  }, [theme]);
+
+  // Toggle between dark and light mode
+  const toggleTheme = () => {
+    setTheme((currentTheme) =>
+      currentTheme === "dark" ? "light" : "dark"
+    );
+  };
+
   // Scroll to top whenever the page changes
   useEffect(() => {
     window.scrollTo({
@@ -62,10 +79,17 @@ function App() {
   };
 
   return (
-    <>
-      <Navbar page={page} setPage={setPage} />
+    <div className={`app ${theme}-theme`}>
+      <Navbar
+        page={page}
+        setPage={setPage}
+        theme={theme}
+        toggleTheme={toggleTheme}
+      />
 
-      <div>{renderPage(page, setPage)}</div>
+      <main>
+        {renderPage(page, setPage)}
+      </main>
 
       <Footer setPage={setPage} />
 
@@ -76,10 +100,10 @@ function App() {
           aria-label="Scroll to top"
           title="Back to top"
         >
-          🔝
+          🢁
         </button>
       )}
-    </>
+    </div>
   );
 }
 

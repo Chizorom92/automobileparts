@@ -1,7 +1,6 @@
-
 import { useState } from "react";
 
-function Navbar({ page, setPage }) {
+function Navbar({ page, setPage, theme, toggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeLink, setActiveLink] = useState(page);
 
@@ -13,7 +12,9 @@ function Navbar({ page, setPage }) {
 
     window.requestAnimationFrame(() => {
       if (section) {
-        document.getElementById(section)?.scrollIntoView({ behavior: "smooth" });
+        document.getElementById(section)?.scrollIntoView({
+          behavior: "smooth",
+        });
       } else {
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
@@ -59,7 +60,7 @@ function Navbar({ page, setPage }) {
         <a
           href="#products"
           className={activeLink === "products" ? "nav-home" : ""}
-          onClick={(event) => selectLink(event, "products", "home", "products") } 
+          onClick={(event) => selectLink(event, "products", "home", "products")}
         >
           Products
         </a>
@@ -93,7 +94,21 @@ function Navbar({ page, setPage }) {
       >
         {menuOpen ? "✕" : "☰"}
       </button>
+
+      {/* THEME TOGGLE */}
+      <button
+        className="theme-toggle"
+        onClick={toggleTheme}
+        aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+        title={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+      >
+        {/* <span className="theme-icon">
+            {theme === "dark" ? "☀" : "☾"}
+          </span> */}
+        <span className="theme-label">{theme === "dark" ? "🔆" : "⏾"}</span>
+      </button>
     </nav>
   );
 }
+
 export default Navbar;
