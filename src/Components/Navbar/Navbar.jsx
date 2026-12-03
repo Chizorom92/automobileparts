@@ -31,7 +31,7 @@ function Navbar({ page, setPage, theme, toggleTheme }) {
       >
         <span className="logo-icon">⚙</span>
 
-        <span>
+        <span className="nav-title">
           <strong>
             JOHN<span>PRO</span>
           </strong>
