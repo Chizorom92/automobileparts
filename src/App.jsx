@@ -100,7 +100,7 @@ function App() {
           aria-label="Scroll to top"
           title="Back to top"
         >
-          🢁
+          ↑
         </button>
       )}
     </div>
