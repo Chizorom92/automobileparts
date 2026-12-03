@@ -105,7 +105,7 @@ function Navbar({ page, setPage, theme, toggleTheme }) {
         {/* <span className="theme-icon">
             {theme === "dark" ? "☀" : "☾"}
           </span> */}
-        <span className="theme-label">{theme === "dark" ? "🔆" : "☾"}</span>
+        <span className="theme-label">{theme === "dark" ? "🔆" : "⏾⋆"}</span>
       </button>
     </nav>
   );
