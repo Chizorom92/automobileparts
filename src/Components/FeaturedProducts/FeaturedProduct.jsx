@@ -7,11 +7,11 @@ const products = [
       "/images/tyre4.png",
   },
   {
-    name: "Engine Oil",
+    name: "Rel Tiger Engine Oil",
     category: "Engine Oil & Lubricants",
     description: "High-quality engine oils designed to protect engine components, reduce friction, improve perfomance and extend engine life. Available in trusted brands and different grades for motocycles, cars, trucks and othe vehicles",
     image:
-      "/images/Total-Mobil-Shell-and-Motul-oils.png",
+      "/images/tiger6.jpg",
   },
   {
     name: "Motor Components",

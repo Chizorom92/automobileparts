@@ -5,9 +5,9 @@ import { useEffect, useState } from "react";
 // Images for About hero carousel
 const aboutHeroImages = [
   "/images/carousal 201.jpg",
-  "/images/carousal 202.jpg",
-  "/images/oil.png",
-  "/images/carousal 301.jpg",
+  "/images/oil-packs.jpg",
+  "/images/tiger6.jpg",
+  "/images/elefante-hero.png",
 ];
 
 const companyValues = [
@@ -110,7 +110,7 @@ export default function About({setPage}) {
       <section className="company-story" id="company-story">
         <div className="company-story-image">
           <img
-            src="/images/warehouse.png"
+            src="/images/store.jpg"
             alt="Machine and motor parts warehouse"
           />
 

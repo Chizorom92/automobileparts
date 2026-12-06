@@ -4,12 +4,14 @@ import { useEffect, useState } from "react";
 
 const heroImages = [
   "/images/hero.jpg",
+  "/images/elefante-hero2.png",
   "/images/carousal 204.jpg",
-  "/images/tyre-room.avif",
+  "/images/tiger2.jpeg",
   "/images/carousal 202.jpg",
   "/images/carousal 301.jpg",
-  "/images/oil.png",
-  "/images/oil2.png"
+  "/images/rel-tiger-hero.png",
+  "/images/oil-packs.jpg",
+  "/images/tools-shade.jpeg"
 ];
 
 export default function Hero({ setPage }) {
