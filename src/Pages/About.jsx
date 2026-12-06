@@ -1,7 +1,6 @@
 import "./About.css";
 import { useEffect, useState } from "react";
 
-
 // Images for About hero carousel
 const aboutHeroImages = [
   "/images/carousal 201.jpg",
@@ -37,7 +36,7 @@ const companyValues = [
   },
 ];
 
-export default function About({setPage}) {
+export default function About({ setPage }) {
   const [currentHeroSlide, setCurrentHeroSlide] = useState(0);
   const [heroSlideTransition, setHeroSlideTransition] = useState(true);
   const heroSlides = [...aboutHeroImages, aboutHeroImages[0]];
@@ -76,7 +75,9 @@ export default function About({setPage}) {
           }}
           style={{
             transform: `translateX(-${currentHeroSlide * 100}%)`,
-            transition: heroSlideTransition ? "transform 700ms ease-in-out" : "none",
+            transition: heroSlideTransition
+              ? "transform 700ms ease-in-out"
+              : "none",
           }}
         >
           {heroSlides.map((image, index) => (
@@ -146,7 +147,12 @@ export default function About({setPage}) {
             long-term relationships with customers.
           </p>
 
-          <a target="_black" non onClick={() => setPage('allproducts')} className="text-link">
+          <a
+            target="_black"
+            non
+            onClick={() => setPage("allproducts")}
+            className="text-link"
+          >
             Explore Our Products <span>↗</span>
           </a>
         </div>
@@ -170,10 +176,7 @@ export default function About({setPage}) {
 
         <div className="owner-profile">
           <div className="owner-photo">
-            <img
-              src="/images/dp 2.png"
-              alt="CEO and founder of the business"
-            />
+            <img src="/images/dp 2.pn" alt="CEO and founder of the business" />
 
             <div className="owner-photo-label">
               <span>LEADERSHIP</span>
@@ -186,7 +189,7 @@ export default function About({setPage}) {
               CHIEF EXECUTIVE OFFICER / FOUNDER
             </span>
 
-            <h3>Maurice Benjamin Chizorom</h3>
+            <h3> </h3>
 
             <p className="owner-intro">
               Leading with purpose, driven by quality and committed to building
@@ -227,7 +230,7 @@ export default function About({setPage}) {
               </div>
             </div>
 
-            <a onClick={() => setPage('contact')} className="btn-primary">
+            <a onClick={() => setPage("contact")} className="btn-primary">
               Connect With Us <span>↗</span>
             </a>
           </div>
@@ -311,7 +314,7 @@ export default function About({setPage}) {
         </p>
 
         <div className="hero-buttons">
-          <a onClick={() => setPage('allproducts')} className="btn-primary">
+          <a onClick={() => setPage("allproducts")} className="btn-primary">
             Explore Products <span>↗</span>
           </a>
 

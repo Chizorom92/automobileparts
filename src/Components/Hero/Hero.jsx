@@ -5,8 +5,8 @@ import { useEffect, useState } from "react";
 const heroImages = [
   "/images/hero.jpg",
   "/images/elefante-hero2.png",
-  "/images/carousal 204.jpg",
-  "/images/tiger2.jpeg",
+  // "/images/carousal 204.jpg",
+  "/images/tiger6.jpg",
   "/images/carousal 202.jpg",
   "/images/carousal 301.jpg",
   "/images/rel-tiger-hero.png",
@@ -22,7 +22,7 @@ export default function Hero({ setPage }) {
   useEffect(() => {
     const intervalId = window.setInterval(() => {
       setCurrentSlide((slide) => slide + 1);
-    }, 3000);
+    }, 4000);
 
     return () => window.clearInterval(intervalId);
   }, []);

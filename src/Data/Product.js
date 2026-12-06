@@ -10,7 +10,8 @@ const allproducts = [
     id: 2,
     name: "Elefante Motorcycle Tyres",
     category: "Tyres & Wheels",
-    description: "Durable elefante tyres suitable for different motorcycle models.",
+    description:
+      "Durable elefante tyres suitable for different motorcycle models.",
     image: "/images/bike-tyre2.jpg",
   },
   {
@@ -47,7 +48,7 @@ const allproducts = [
     category: "Vehicle Maintenance Products",
     description:
       "High-quality radiator flush for optimal cooling system performance.",
-    image: "/images/Radiator-Flush.png",
+    image: "/images/radiator-flush.jpeg",
   },
   {
     id: 8,
@@ -135,7 +136,7 @@ const allproducts = [
     category: "Bearings",
     description:
       "Crankcase center bearing designed to support smooth engine operation.",
-    image: null,
+    image: "images/others/crank-case-bearing.png",
   },
   {
     id: 19,
@@ -233,14 +234,15 @@ const allproducts = [
     category: "Motorcycle Parts",
     description:
       "Front motor guard designed to provide added protection for compatible Win motorcycles.",
-    image: "images/parts2/front-motor-guard.png",
+    image: "images/others/Elefante-motor-guard.png",
   },
   {
     id: 38,
     name: "Exhaust Pipe White",
     category: "Motorcycle Parts",
-    description: "White anti-rust exhaust pipe for compatible motorcycle models.",
-    image: null,
+    description:
+      "White anti-rust exhaust pipe for compatible motorcycle models.",
+    image: "images/others/exhaust-pipe.png",
   },
   {
     id: 39,
@@ -248,7 +250,7 @@ const allproducts = [
     category: "Motorcycle Parts",
     description:
       "Replacement kick starter component for compatible Win100 motorcycles.",
-    image: "images/parts2/kick Starter.png",
+    image: "images/others/kick-shaft.png",
   },
   {
     id: 40,
@@ -265,7 +267,7 @@ const allproducts = [
     category: "Clutch Components",
     description:
       "Complete clutch fibre component for compatible Win100 motorcycle models.",
-    image: null,
+    image: "images/others/complete-clutch-fibre.png",
   },
   {
     id: 43,
@@ -312,11 +314,11 @@ const allproducts = [
 
   {
     id: 48,
-    name: "Gasket Complete ",
+    name: "Complete Gasket ",
     category: "Gaskets & Seals",
     description:
       "Complete replacement gasket set for compatible Win100 motorcycle engines.",
-    image: null,
+    image: "images/others/complete-gasket.png",
   },
   {
     id: 51,
@@ -324,7 +326,7 @@ const allproducts = [
     category: "Gaskets & Seals",
     description:
       "Replacement cylinder head gasket for compatible Win-110 motorcycle engines.",
-    image: null,
+    image: "images/others/gasket-head.png",
   },
 
   {
@@ -342,7 +344,7 @@ const allproducts = [
     category: "Others",
     description:
       "BOPP adhesive packaging tape for general packaging applications.",
-    image: null,
+    image: "images/others/bopp-tape.png",
   },
 
   {
@@ -364,8 +366,7 @@ const allproducts = [
     id: 60,
     name: "Magnet Cover",
     category: "Engine Components",
-    description:
-      "Replacement magnet cover for compatible motorcycle engines.",
+    description: "Replacement magnet cover for compatible motorcycle engines.",
     image: "images/parts/magnet-cover.png",
   },
   {
@@ -407,7 +408,7 @@ const allproducts = [
     category: "Transmission & Drive",
     description:
       "Size 17 rear spindle component for compatible motorcycle assemblies.",
-    image: null,
+    image: "images/others/black-spindle17.png",
   },
   {
     id: 69,
@@ -415,7 +416,7 @@ const allproducts = [
     category: "Transmission & Drive",
     description:
       "Size 14 middle spindle for compatible motorcycle mechanical assemblies.",
-    image: null,
+    image: "images/others/middle-spindle.png",
   },
   {
     id: 70,
@@ -452,7 +453,7 @@ const allproducts = [
     name: "Handlebar",
     category: "Motorcycle Parts",
     description: "Lifan replacement motorcycle handlebar.",
-    image: null,
+    image: "images/others/handle-bar.png",
   },
   {
     id: 75,
@@ -475,54 +476,38 @@ const allproducts = [
     description: "Replacement front fender for compatible motorcycle models.",
     image: null,
   },
-  {
-    id: 78,
-    name: "Tank Lifo Mix",
-    category: "Motorcycle Parts",
-    description: "Motorcycle tank component as listed in the supplied invoice.",
-    image: null,
-  },
-  {
-    id: 79,
-    name: "X-Delight Big A-B",
-    category: "Motorcycle Parts",
-    description:
-      "X-Delight large A-B motorcycle component as listed in the invoice.",
-    image: null,
-  },
-  {
-    id: 80,
-    name: "X-Delight Small A-B",
-    category: "Motorcycle Parts",
-    description:
-      "X-Delight small A-B motorcycle component as listed in the invoice.",
-    image: null,
-  },
+  // {
+  //   id: 78,
+  //   name: "Tank Lifo Mix",
+  //   category: "Motorcycle Parts",
+  //   description: "Motorcycle tank component as listed in the supplied invoice.",
+  //   image: null,
+  // },
+  // {
+  //   id: 79,
+  //   name: "X-Delight Big A-B",
+  //   category: "Motorcycle Parts",
+  //   description:
+  //     "X-Delight large A-B motorcycle component as listed in the invoice.",
+  //   image: null,
+  // },
+  // {
+  //   id: 80,
+  //   name: "X-Delight Small A-B",
+  //   category: "Motorcycle Parts",
+  //   description:
+  //     "X-Delight small A-B motorcycle component as listed in the invoice.",
+  //   image: null,
+  // },
 
   {
     id: 81,
-    name: "Break Shoe ",
-    category: "Brake Components",
+    name: "Brake Shoe ",
+    category: "Motorcycle Parts",
     description:
       "Elefante motorcycle brake shoe for compatible braking systems.",
-    image: null,
+    image: "images/others/brake-shoe.jpg",
   },
-  {
-    id: 82,
-    name: "Break Shoe Elefante",
-    category: "Brake Components",
-    description: "Elefante replacement brake shoe for compatible motorcycles.",
-    image: null,
-  },
-  {
-    id: 83,
-    name: "Brake Shoe Elefante Simple",
-    category: "Brake Components",
-    description:
-      "Elefante Simple replacement brake shoe for compatible motorcycles.",
-    image: null,
-  },
-
   {
     id: 84,
     name: "Light Coil",
@@ -577,7 +562,7 @@ const allproducts = [
     category: "Fuel System",
     description:
       "Elafante carburetor for compatible Win100 motorcycle engines.",
-    image: null,
+    image: "images/others/carburator.png",
   },
   {
     id: 93,
@@ -585,16 +570,16 @@ const allproducts = [
     category: "Fuel System",
     description:
       "XL Elafante replacement carburetor for compatible motorcycle engines.",
-    image: null,
+    image: "images/others/carburetor-XL.png",
   },
 
   {
     id: 94,
-    name: "Front Shock Absorber Win100",
+    name: "Front Shock Absorber ",
     category: "Suspension & Steering",
     description:
       "Front shock absorber for compatible Win100 motorcycle suspension systems.",
-    image: null,
+    image: "images/others/front-shock.png",
   },
 
   {
@@ -627,15 +612,15 @@ const allproducts = [
     category: "Others",
     description:
       "Insulating tape for general electrical and maintenance applications.",
-    image: null,
+    image: "images/others/insulating-tape.png",
   },
   {
     id: 99,
-    name: "Silicone 3+3 Black",
+    name: "Silicon 3+3 Black",
     category: "Others",
     description:
       "Black silicone product listed as 3+3 in the supplied invoice.",
-    image: null,
+    image: "images/others/black-silicon.png",
   },
 
   {
@@ -718,7 +703,172 @@ const allproducts = [
     description:
       "Ensure smooth engine operation with durable motorcycle timing chains for accurate valve timing, reliable performance and long-lasting engine efficiency. Available for differenct motorcycle models",
     image: "/images/motorcycle-timing-chain.jpg",
-  }
+  },
+  {
+    id: 110,
+    name: "Valve",
+    category: "Engine Components",
+    description: "Replacement valve for compatible motorcycle engines.",
+    image: "images/others/valve.png",
+  },
+  // {
+  //   id: 111,
+  //   name: "Valve",
+  //   category: "Engine Components",
+  //   description: "Replacement valve for compatible Elsebio motorcycle engines.",
+  //   image: null,
+  // },
+  {
+    id: 112,
+    name: "Black Motorcycle Tank",
+    category: "Motorcycle Parts",
+    description: "Black fuel tank for compatible Lifan Win 100 motorcycles.",
+    image: "images/others/black-tank.png",
+  },
+  {
+    id: 113,
+    name: "Blue Motrocycle Tank",
+    category: "Motorcycle Parts",
+    description: "Blue fuel tank for compatible Lifan motorcycles.",
+    image: "images/others/blue-tank.png",
+  },
+  {
+    id: 114,
+    name: "Red Motorcycle Tank",
+    category: "Motorcycle Parts",
+    description: "Red fuel tank for compatible Lifan motorcycles.",
+    image: "images/others/red-tank.png",
+  },
+  {
+    id: 115,
+    name: "Black Special Rim  300-17",
+    category: "Tyres & Wheels",
+    description: "Black special motorcycle rim in 300-17 size.",
+    image: "/images/Wheel-rims-nuts-bolts.png",
+  },
+  {
+    id: 116,
+    name: "Special Rim White 300-17",
+    category: "Tyres & Wheels",
+    description: "White special motorcycle rim in 300-17 size.",
+    image: "/images/Wheel-rims-nuts-bolts.png",
+  },
+  {
+    id: 117,
+    name: "Special Rim Black 250-18",
+    category: "Tyres & Wheels",
+    description: "Black special motorcycle rim in 250-18 size.",
+    image: "/images/Wheel-rims-nuts-bolts.png",
+  },
+  // {
+  //   id: 118,
+  //   name: "Special Rim White 250-18",
+  //   category: "Tyres & Wheels",
+  //   description: "White special motorcycle rim in 250-18 size.",
+  //   image: "/images/Wheel-rims-nuts-bolts.png",
+  // },
+  // {
+  //   id: 119,
+  //   name: "Tank Cover ",
+  //   category: "Motorcycle Parts",
+  //   description: "Replacement tank cover for a compatible Lifo motorcycle.",
+  //   image: "/images/parts2/tank-cover.png",
+  // },
+  {
+    id: 120,
+    name: "Air Pump",
+    category: "Tools & Equipment",
+    description: "Air pump for inflating motorcycle tyres.",
+    image: "images/others/air-pump.png",
+  },
+  // {
+  //   id: 121,
+  //   name: "Timing Chain Set SR",
+  //   category: "Transmission & Drive",
+  //   description: "Timing chain set for compatible SR motorcycle engines.",
+  //   image: null,
+  // },
+  // {
+  //   id: 122,
+  //   name: "Timing Chain Set Mutola",
+  //   category: "Transmission & Drive",
+  //   description: "Timing chain set for compatible Mutola motorcycle engines.",
+  //   image: null,
+  // },
+  {
+    id: 123,
+    name: "Motorcycle Horn",
+    category: "Vehicle & Motorcycle Electrical Components",
+    description: "Small replacement horn for compatible motorcycles.",
+    image: "images/others/horn.png",
+  },
+  // {
+  //   id: 124,
+  //   name: "Kick Shaft ",
+  //   category: "Motorcycle Parts",
+  //   description: "Replacement kick shaft for compatible Lifan motorcycles.",
+  //   image: null,
+  // },
+  {
+    id: 125,
+    name: "Exhaust Screw with Nut",
+    category: "Motorcycle Parts",
+    description: "Exhaust mounting screw supplied with a nut.",
+    image: "images/others/",
+  },
+  {
+    id: 126,
+    name: "Shock Pad and Screw",
+    category: "Suspension & Steering",
+    description:
+      "Shock pad and screw for compatible motorcycle suspension assemblies.",
+    image: "images/others/shockpad-screw.png",
+  },
+  {
+    id: 127,
+    name: "Exhaust Muffler",
+    category: "Motorcycle Parts",
+    description: "Replacement exhaust muffler for compatible motorcycles.",
+    image: null,
+  },
+  {
+    id: 128,
+    name: "Gear Cable",
+    category: "Transmission & Drive",
+    description:
+      "Replacement gear cable for compatible motorcycle transmissions.",
+    image: null,
+  },
+  // {
+  //   id: 129,
+  //   name: "Complete Clutch",
+  //   category: "Clutch Components",
+  //   description:
+  //     "Complete replacement clutch assembly for compatible motorcycles.",
+  //   image: null,
+  // },
+  // {
+  //   id: 130,
+  //   name: "Steering Nut",
+  //   category: "Suspension & Steering",
+  //   description:
+  //     "Replacement steering nut for compatible motorcycle assemblies.",
+  //   image: null,
+  // },
+  // {
+  //   id: 131,
+  //   name: "Tools 14-15",
+  //   category: "Tools & Equipment",
+  //   description: "Motorcycle tool in 14-15 size.",
+  //   image: "/images/tools-shade.jpeg",
+  // },
+  // {
+  //   id: 132,
+  //   name: "Tools 16-17",
+  //   category: "Tools & Equipment",
+  //   description: "Motorcycle tool in 16-17 size.",
+  //   image: "/images/tools-shade.jpeg",
+  // },
 ];
 
 export default allproducts;

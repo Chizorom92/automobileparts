@@ -1,5 +1,5 @@
 export default function ContactCTA() {
-  const whatsappNumber = "2348028682900";
+  const whatsappNumber = "258864737451";
 
   return (
     <section className="contact-cta" id="contact">
@@ -27,7 +27,7 @@ export default function ContactCTA() {
             Chat on WhatsApp ↗
           </a>
 
-          <a href="tel:+2348028682900" className="btn-secondary">
+          <a href="tel:+258864737451" className="btn-secondary">
             Call Us
           </a>
         </div>

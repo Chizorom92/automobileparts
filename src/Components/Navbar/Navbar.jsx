@@ -29,14 +29,13 @@ function Navbar({ page, setPage, theme, toggleTheme }) {
         className="logo"
         onClick={(event) => selectLink(event, "home", "home", "home")}
       >
-        <span className="logo-icon">⚙</span>
-
-        <span className="nav-title">
-          <strong>
-            JOHN<span>PRO</span>
-          </strong>
-          <small>MACHINE & MOTOR PARTS</small>
-        </span>
+        <img
+          className="brand-logo-image"
+          src="/images/logo2.jpg"
+          alt="jEN Johnson Pecas Limitada, business 863858704, Rel Tiger and Elefante"
+          width="100"
+          height="100"
+        />
       </a>
 
       {/* NAVIGATION */}

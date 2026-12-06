@@ -3,7 +3,7 @@ import "./Product.css";
 import allproducts from "../../Data/Product";
 
 const WHATSAPP_NUMBER = "2348028682900";
-const PRODUCTS_PER_PAGE = 10;
+const PRODUCTS_PER_PAGE = 12;
 
 function Products() {
   const [searchTerm, setSearchTerm] = useState("");
