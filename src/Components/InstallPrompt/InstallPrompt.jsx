@@ -121,7 +121,7 @@ function InstallPrompt() {
 
         <img
           className="install-prompt-icon"
-          src="/images/logo1.jpg"
+          src="/images/logo2.jpg"
           alt=""
           aria-hidden="true"
         />
