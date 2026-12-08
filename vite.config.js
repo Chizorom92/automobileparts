@@ -25,7 +25,7 @@ export default defineConfig({
         scope: '/',
         icons: [
           {
-            src: '/images/logo1.jpg',
+            src: '/images/logo2.jpg',
             sizes: 'any',
             type: 'image/jpeg',
             purpose: 'any maskable',
