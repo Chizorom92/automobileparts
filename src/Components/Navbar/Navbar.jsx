@@ -21,6 +21,7 @@ function Navbar({ page, setPage, theme, toggleTheme }) {
     });
   };
 
+
   return (
     <nav className="navbar">
       {/* LOGO */}
@@ -74,7 +75,7 @@ function Navbar({ page, setPage, theme, toggleTheme }) {
 
         {/* GET IN TOUCH BUTTON */}
         <a
-          href="https://wa.me/2348028682900"
+          href="https://wa.me/258864737451"
           className="nav-contact-btn"
           target="_blank"
           rel="noopener noreferrer"

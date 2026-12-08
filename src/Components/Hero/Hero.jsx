@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 
 const heroImages = [
-  "/images/hero.jpg",
+  "/images/parts/brand-store.png",
   "/images/elefante-hero2.png",
   // "/images/carousal 204.jpg",
   "/images/tiger6.jpg",
@@ -66,7 +66,7 @@ export default function Hero({ setPage }) {
         </div>
          
         <h1>
-          Quality Machine & Motor Parts <span>You Can Trust.</span>
+          Motorcycle Oils & Spare Parts <span>You Can Trust.</span>
         </h1>
          
         <p>

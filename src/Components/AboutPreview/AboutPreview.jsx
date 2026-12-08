@@ -3,7 +3,7 @@ function AboutPreview({ setPage }) {
     <section className="about-section" id="about">
       <div className="about-image">
         <img
-          src="/images/others/rel-tiger-oi- hero.png"
+          src="/images/parts/oil-containers.png"
           alt="Machine parts and automotive components"
         />
 

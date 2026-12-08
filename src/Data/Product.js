@@ -50,13 +50,13 @@ const allproducts = [
       "High-quality radiator flush for optimal cooling system performance.",
     image: "/images/radiator-flush.jpeg",
   },
-  {
-    id: 8,
-    name: "Starter Motors",
-    category: "Car & Vehicle Parts",
-    description: "High-quality starter motor for reliable engine starting.",
-    image: "/images/Starter-Motor.png",
-  },
+  // {
+  //   id: 8,
+  //   name: "Starter Motors",
+  //   category: "Car & Vehicle Parts",
+  //   description: "High-quality starter motor for reliable engine starting.",
+  //   image: "/images/Starter-Motor.png",
+  // },
   {
     id: 9,
     name: "Voltage Regulators",
@@ -65,14 +65,14 @@ const allproducts = [
       "High-quality voltage regulator for optimal electrical performance.",
     image: "/images/Voltage-Regulator.png",
   },
-  {
-    id: 10,
-    name: "Vehicle Wheels",
-    category: "Tyres & Wheels",
-    description:
-      "Durable, high-quality vehicle wheels available in differnt sizes, designs, adn brands to suit your vehicle.",
-    image: "/images/Wheel-rims-nuts-bolts.png",
-  },
+  // {
+  //   id: 10,
+  //   name: "Vehicle Wheels",
+  //   category: "Tyres & Wheels",
+  //   description:
+  //     "Durable, high-quality vehicle wheels available in differnt sizes, designs, adn brands to suit your vehicle.",
+  //   image: "/images/Wheel-rims-nuts-bolts.png",
+  // },
   {
     id: 11,
     name: "Motorcycle Timing Chain",
@@ -739,27 +739,27 @@ const allproducts = [
     description: "Red fuel tank for compatible Lifan motorcycles.",
     image: "images/others/red-tank.png",
   },
-  {
-    id: 115,
-    name: "Black Special Rim  300-17",
-    category: "Tyres & Wheels",
-    description: "Black special motorcycle rim in 300-17 size.",
-    image: "/images/Wheel-rims-nuts-bolts.png",
-  },
-  {
-    id: 116,
-    name: "Special Rim White 300-17",
-    category: "Tyres & Wheels",
-    description: "White special motorcycle rim in 300-17 size.",
-    image: "/images/Wheel-rims-nuts-bolts.png",
-  },
-  {
-    id: 117,
-    name: "Special Rim Black 250-18",
-    category: "Tyres & Wheels",
-    description: "Black special motorcycle rim in 250-18 size.",
-    image: "/images/Wheel-rims-nuts-bolts.png",
-  },
+  // {
+  //   id: 115,
+  //   name: "Black Special Rim  300-17",
+  //   category: "Tyres & Wheels",
+  //   description: "Black special motorcycle rim in 300-17 size.",
+  //   image: "/images/Wheel-rims-nuts-bolts.png",
+  // },
+  // {
+  //   id: 116,
+  //   name: "Special Rim White 300-17",
+  //   category: "Tyres & Wheels",
+  //   description: "White special motorcycle rim in 300-17 size.",
+  //   image: "/images/Wheel-rims-nuts-bolts.png",
+  // },
+  // {
+  //   id: 117,
+  //   name: "Special Rim Black 250-18",
+  //   category: "Tyres & Wheels",
+  //   description: "Black special motorcycle rim in 250-18 size.",
+  //   image: "/images/Wheel-rims-nuts-bolts.png",
+  // },
   // {
   //   id: 118,
   //   name: "Special Rim White 250-18",
@@ -814,7 +814,7 @@ const allproducts = [
     name: "Exhaust Screw with Nut",
     category: "Motorcycle Parts",
     description: "Exhaust mounting screw supplied with a nut.",
-    image: "images/others/",
+    image: null,
   },
   {
     id: 126,

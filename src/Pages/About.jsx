@@ -20,7 +20,7 @@ const companyValues = [
     icon: "✓",
     title: "Quality",
     description:
-      "We prioritize dependable machine and motor parts that meet our commitment to quality.",
+      "We focus on motorcycle oils and spare parts selected to serve our customers' needs.",
   },
   {
     icon: "⚙",
@@ -96,8 +96,8 @@ export default function About({ setPage }) {
           </h1>
 
           <p>
-            Discover the business, people and values behind our commitment to
-            machine and motor parts.
+            Get to know our motorcycle oil and spare parts business, proudly
+            serving customers in Nampula, Mozambique.
           </p>
 
           <a href="#company-story" className="btn-primary">
@@ -112,12 +112,12 @@ export default function About({ setPage }) {
         <div className="company-story-image">
           <img
             src="/images/store.jpg"
-            alt="Machine and motor parts warehouse"
+            alt="JN Johnson Pecas Limitada motorcycle products and spare parts"
           />
 
           <div className="story-image-caption">
-            <span>OUR BUSINESS</span>
-            <strong>Quality. Reliability. Service.</strong>
+            <span>BASED IN NAMPULA, MOZAMBIQUE</span>
+            <strong>Your partner in motorcycle oils and spare parts.</strong>
           </div>
         </div>
 
@@ -125,115 +125,192 @@ export default function About({ setPage }) {
           <span className="section-tag">WHO WE ARE</span>
 
           <h2>
-            More Than Parts.
+            Motorcycle Products.
             <br />
-            <span>A Commitment To Quality.</span>
+            <span>Two Brands. One Commitment.</span>
           </h2>
 
           <p>
-            We are a machine and motor parts business dedicated to supplying
-            components and equipment solutions for customers across different
-            industries.
+            jEN Johnson Pecas Limitada is a motorcycle products and spare parts
+            business based in Nampula, Mozambique. We bring together two
+            dedicated brands to help customers find motorcycle oils and
+            essential parts in one place.
           </p>
 
           <p>
-            Our focus is on providing quality-conscious product sourcing,
-            dependable customer service and assistance in finding the right
-            components for different needs.
+            Rel Tiger is our motorcycle engine oil brand, available in 1L, 2L,
+            3L, 4L and 5L sizes. Elefante offers a wide range of motorcycle parts
+            and accessories for everyday maintenance and replacement needs.
           </p>
 
           <p>
-            We believe that good business is built on trust, integrity and
-            long-term relationships with customers.
+            We are committed to providing customers access to these products
+            while building lasting relationships through reliable service.
           </p>
 
-          <a
-            target="_black"
-            non
+          <button
+            type="button"
             onClick={() => setPage("allproducts")}
             className="text-link"
           >
             Explore Our Products <span>↗</span>
-          </a>
+          </button>
         </div>
       </section>
 
-      {/* CEO / OWNER PROFILE */}
+      {/* OUR BRANDS */}
 
-      <section className="owner-section" id="owner">
-        <div className="owner-heading">
-          <span className="section-tag">THE PERSON BEHIND THE BUSINESS</span>
-
+      <section className="brands-section" id="brands">
+        <div className="brands-heading">
+          <span className="section-tag">OUR PRODUCTS & BRANDS</span>
           <h2>
-            Meet Our <span>CEO & Founder.</span>
+            Meet <span>Rel Tiger & Elefante.</span>
           </h2>
-
           <p>
-            Every great business has a person behind its vision. Get to know the
-            leadership and commitment driving our business.
+            jEN Johnson Pecas Limitada brings together motorcycle engine oils
+            and essential spare parts to support riders and repair needs.
           </p>
         </div>
 
-        <div className="owner-profile">
-          <div className="owner-photo">
-            <img src="/images/dp 2.pn" alt="CEO and founder of the business" />
-
-            <div className="owner-photo-label">
-              <span>LEADERSHIP</span>
-              <strong>Vision. Experience. Commitment.</strong>
+        <div className="brands-grid">
+          <article className="brand-card">
+            <div className="brand-card-heading">
+              <span className="brand-label">MOTORCYCLE ENGINE OIL</span>
+              <h3>Rel Tiger</h3>
             </div>
-          </div>
-
-          <div className="owner-details">
-            <span className="owner-position">
-              CHIEF EXECUTIVE OFFICER / FOUNDER
-            </span>
-
-            <h3> </h3>
-
-            <p className="owner-intro">
-              Leading with purpose, driven by quality and committed to building
-              lasting business relationships.
-            </p>
-
-            <div className="owner-divider"></div>
-
-            <h4>About the Founder</h4>
-
             <p>
-              [Write a short biography about the business owner. Explain how
-              they started the business, their experience in the machine and
-              motor parts industry, and what motivated them to establish the
-              company.]
+              Rel Tiger motorcycle engine oil comes in a range of sizes to suit
+              different customer needs, from a handy 1L container to larger
+              5L containers.
             </p>
 
-            <p>
-              [Explain their professional background, knowledge of the industry,
-              approach to customer service and their vision for the future of
-              the business.]
-            </p>
+            <div className="oil-image-grid">
+              <figure className="product-image-card">
+                <img
+                  src="/images/tiger1.jpeg"
+                  alt="Rel Tiger 1 litre motorcycle oil container"
+                  loading="lazy"
+                />
+                <figcaption>1L container</figcaption>
+              </figure>
+              <figure className="product-image-card">
+                <img
+                  src="/images/tiger3.jpeg"
+                  alt="Rel Tiger 1 litre motorcycle oil container"
+                  loading="lazy"
+                />
+                <figcaption>1L container</figcaption>
+              </figure>
 
-            <div className="owner-highlights">
-              <div>
-                <span>01</span>
-                <strong>Industry Experience</strong>
-              </div>
+              <figure className="product-image-card">
+                <img
+                  src="/images/tiger2.jpeg"
+                  alt="Rel Tiger 1 litre motorcycle oil container"
+                  loading="lazy"
+                />
+                <figcaption>1L container</figcaption>
+              </figure>
 
-              <div>
-                <span>02</span>
-                <strong>Business Leadership</strong>
-              </div>
+              <figure className="product-image-card">
+                <img
+                  src="/images/tiger4.jpeg"
+                  alt="Rel Tiger 1 litre motorcycle oil container"
+                  loading="lazy"
+                />
+                <figcaption>1L container</figcaption>
+              </figure>
 
-              <div>
-                <span>03</span>
-                <strong>Commitment To Quality</strong>
-              </div>
+              <figure className="product-image-card">
+                <img
+                  src="/images/tiger6.jpg"
+                  alt="Rel Tiger 5 litre motorcycle oil container"
+                  loading="lazy"
+                />
+                <figcaption>5L container</figcaption>
+              </figure>
+
+              <figure className="product-image-card">
+                <img
+                  src="/images/oil-packs.jpg"
+                  alt="Rel Tiger Oil Pack"
+                  loading="lazy"
+                />
+                <figcaption>1L container</figcaption>
+              </figure>
             </div>
 
-            <a onClick={() => setPage("contact")} className="btn-primary">
-              Connect With Us <span>↗</span>
-            </a>
-          </div>
+            <div className="oil-capacities" aria-label="Available oil sizes">
+              {["1L", "2L", "3L", "4L", "5L"].map((size) => (
+                <span key={size}>{size}</span>
+              ))}
+            </div>
+          </article>
+
+          {/* MOTORCYCLE PARTS */}
+
+          <article className="brand-card">
+            <div className="brand-card-heading">
+              <span className="brand-label">MOTORCYCLE SPARE PARTS</span>
+              <h3>Elefante</h3>
+            </div>
+            <p>
+              Elefante offers motorcycle parts and accessories including motorcycle tyres, seats,
+              handlebars, fuel tanks, tank covers, exhausts, shock absorbers,
+              engine components and more.
+            </p>
+
+            <div className="parts-image-grid">
+              <figure className="product-image-card">
+                <img
+                  src="/images/parts2/blue%20seat.png"
+                  alt="Elefante motorcycle seat"
+                  loading="lazy"
+                />
+                <figcaption>Seats</figcaption>
+              </figure>
+              <figure className="product-image-card">
+                <img
+                  src="/images/bike-tyre2.jpg"
+                  alt="Motorcycle handlebar"
+                  loading="lazy"
+                />
+                <figcaption>Bike Tyre</figcaption>
+              </figure>
+              <figure className="product-image-card">
+                <img
+                  src="/images/others/blue-tank.png"
+                  alt="Blue motorcycle fuel tank"
+                  loading="lazy"
+                />
+                <figcaption>Fuel tanks</figcaption>
+              </figure>
+              <figure className="product-image-card">
+                <img
+                  src="/images/parts/ele-tyres.png"
+                  alt=""bike tyre
+                  loading="lazy"
+                />
+                <figcaption>Bike Tyre</figcaption>
+              </figure>`
+              `
+              <figure className="product-image-card">
+                <img
+                  src="/images/tyre_view.png"
+                  alt=""bike tyre
+                  loading="lazy"
+                />
+                <figcaption>Bike Tyre</figcaption>
+              </figure>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setPage("allproducts")}
+              className="text-link"
+            >
+              Browse Our Products <span>↗</span>
+            </button>
+          </article>
         </div>
       </section>
 
@@ -247,9 +324,9 @@ export default function About({ setPage }) {
           <h3>Our Mission</h3>
 
           <p>
-            To provide dependable machine and motor parts solutions through
-            quality-conscious sourcing, professional service and strong customer
-            relationships.
+            To provide customers with access to motorcycle oils and spare parts
+            while building lasting relationships through quality products and
+            reliable service.
           </p>
         </div>
 
@@ -260,9 +337,8 @@ export default function About({ setPage }) {
           <h3>Our Vision</h3>
 
           <p>
-            To become a trusted and recognized destination for machine and motor
-            parts, known for reliability, professionalism and customer
-            confidence.
+            To be a trusted partner for motorcycle oils and spare parts in
+            Nampula and beyond, known for dependable products and service.
           </p>
         </div>
       </section>
@@ -304,13 +380,13 @@ export default function About({ setPage }) {
         <span className="section-tag">LET'S WORK TOGETHER</span>
 
         <h2>
-          Looking For Reliable
-          <span> Machine & Motor Parts?</span>
+          Looking For Motorcycle
+          <span> Oils & Spare Parts?</span>
         </h2>
 
         <p>
-          Talk to our team about your requirements. We are ready to help you
-          find the right parts.
+          JN Johnson Pecas Limitada is your partner in motorcycle oils and
+          spare parts. Visit us in Nampula, Mozambique.
         </p>
 
         <div className="hero-buttons">
@@ -318,7 +394,7 @@ export default function About({ setPage }) {
             Explore Products <span>↗</span>
           </a>
 
-          <a href="/contact" className="btn-secondary">
+          <a onClick={() => setPage('contact')} className="btn-secondary">
             Contact Us
           </a>
         </div>

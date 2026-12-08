@@ -47,7 +47,7 @@ export default function WhyChooseUs() {
     <section className="why-section" id="why-us">
       <div className="why-heading">
         <span className="section-tag">
-          THE JOHNPRO STANDARD
+          The jEN JOHNSON PECAS LIMITADA STANDARD
         </span>
 
         <h2>
@@ -81,9 +81,9 @@ export default function WhyChooseUs() {
           </h3>
 
           <p>
-            We are committed to sourcing and supplying dependable
-            machine and motor parts, helping our customers make
-            confident purchasing decisions.
+            We are committed to sourcing and supplying dependable machine and
+            motor parts, helping our customers make confident purchasing
+            decisions.
           </p>
 
           <div className="quality-features">
@@ -114,13 +114,9 @@ export default function WhyChooseUs() {
           {reasons.map((reason, index) => (
             <article className="trust-card" key={reason.title}>
               <div className="trust-card-top">
-                <div className="trust-icon">
-                  {reason.icon}
-                </div>
+                <div className="trust-icon">{reason.icon}</div>
 
-                <span className="trust-number">
-                  0{index + 1}
-                </span>
+                <span className="trust-number">0{index + 1}</span>
               </div>
 
               <h3>{reason.title}</h3>
