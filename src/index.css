@@ -192,6 +192,7 @@ img {
   white-space: nowrap;
   cursor: pointer;
   transition: background-color 0.3s;
+  
 }
 
 .nav-links .nav-install-btn:hover {
@@ -257,6 +258,10 @@ img {
   }
 
   .nav-contact-btn {
+    width: 50%;
+  }
+
+  .nav-install-btn{
     width: 50%;
   }
 }

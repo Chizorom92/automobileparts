@@ -134,7 +134,7 @@ function InstallPrompt() {
             ? isAppleMobile
               ? "In Safari, tap Share, then choose “Add to Home Screen” and confirm."
               : "Open your browser menu and select “Install app” or “Add to Home screen”."
-            : "Keep JN Johnson Pecas close by for quick access to motorcycle oils and spare parts."}
+            : "Keep jEN Johnson Pecas Limitada close by for quick access to motorcycle oils and spare parts."}
         </p>
 
         {showInstructions ? (
