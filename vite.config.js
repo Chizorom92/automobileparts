@@ -16,7 +16,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       manifest: {
         name: 'jEN Johnson Pecas Limitada',
-        short_name: ' Johnson Pecas',
+        short_name: ' jEN Johnson Pecas',
         description: 'Motorcycle oils and spare parts in Nampula, Mozambique.',
         theme_color: '#080b10',
         background_color: '#080b10',

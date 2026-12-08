@@ -83,6 +83,17 @@ function Navbar({ page, setPage, theme, toggleTheme }) {
         >
           Get In Touch <span>↗</span>
         </a>
+
+        <button
+          type="button"
+          className="nav-install-btn"
+          onClick={() => {
+            setMenuOpen(false);
+            window.dispatchEvent(new Event("jn-open-install-prompt"));
+          }}
+        >
+          Install App <span aria-hidden="true">↓</span>
+        </button>
       </div>
 
       {/* MOBILE MENU */}

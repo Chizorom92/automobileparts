@@ -180,6 +180,24 @@ img {
   color: #111;
 }
 
+.nav-links .nav-install-btn {
+  border: 0;
+  border-radius: 5px;
+  padding: 12px 20px;
+  background: var(--accent);
+  color: #111;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.nav-links .nav-install-btn:hover {
+  background: var(--accent-hover);
+}
+
 .menu-toggle {
   display: none;
   background: transparent;

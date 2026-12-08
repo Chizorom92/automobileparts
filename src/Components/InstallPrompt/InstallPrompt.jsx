@@ -16,23 +16,35 @@ function InstallPrompt() {
   const isAppleMobile = /iPhone|iPad|iPod/i.test(navigator.userAgent);
 
   useEffect(() => {
-    if (isInstalled) {
-      return undefined;
-    }
-
     const dismissedAt = Number(localStorage.getItem(dismissedKey));
-    if (dismissedAt && Date.now() - dismissedAt < dismissalDuration) {
-      return undefined;
-    }
-
-    const promptTimer = window.setTimeout(() => {
-      setShowPrompt(true);
-    }, 2500);
+    const shouldAutoShow =
+      !dismissedAt || Date.now() - dismissedAt >= dismissalDuration;
+    const promptTimer =
+      !isInstalled && shouldAutoShow
+        ? window.setTimeout(() => {
+            setShowPrompt(true);
+          }, 2500)
+        : undefined;
 
     const handleBeforeInstallPrompt = (event) => {
+      if (isInstalled) {
+        return;
+      }
+
       event.preventDefault();
       setDeferredPrompt(event);
-      window.clearTimeout(promptTimer);
+      if (promptTimer) {
+        window.clearTimeout(promptTimer);
+      }
+      setShowPrompt(true);
+    };
+
+    const handleOpenInstallPrompt = () => {
+      if (isInstalled) {
+        return;
+      }
+
+      setShowInstructions(false);
       setShowPrompt(true);
     };
 
@@ -43,13 +55,20 @@ function InstallPrompt() {
     };
 
     window.addEventListener("beforeinstallprompt", handleBeforeInstallPrompt);
+    window.addEventListener("jn-open-install-prompt", handleOpenInstallPrompt);
     window.addEventListener("appinstalled", handleAppInstalled);
 
     return () => {
-      window.clearTimeout(promptTimer);
+      if (promptTimer) {
+        window.clearTimeout(promptTimer);
+      }
       window.removeEventListener(
         "beforeinstallprompt",
         handleBeforeInstallPrompt
+      );
+      window.removeEventListener(
+        "jn-open-install-prompt",
+        handleOpenInstallPrompt
       );
       window.removeEventListener("appinstalled", handleAppInstalled);
     };
@@ -102,7 +121,7 @@ function InstallPrompt() {
 
         <img
           className="install-prompt-icon"
-          src="/app-icon.svg"
+          src="/images/logo1.jpg"
           alt=""
           aria-hidden="true"
         />
