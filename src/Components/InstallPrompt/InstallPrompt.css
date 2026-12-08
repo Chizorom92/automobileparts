@@ -1,0 +1,129 @@
+.install-prompt-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.68);
+  animation: install-prompt-fade-in 180ms ease-out;
+}
+
+.install-prompt {
+  position: relative;
+  width: min(420px, 100%);
+  padding: 34px;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  animation: install-prompt-rise-in 220ms ease-out;
+}
+
+.install-prompt-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.install-prompt-icon {
+  width: 66px;
+  height: 66px;
+  margin: 0 auto 16px;
+  border-radius: 15px;
+}
+
+.install-prompt-tag {
+  color: var(--accent-color);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.install-prompt h2 {
+  margin: 9px 0 12px;
+  font-size: 24px;
+}
+
+.install-prompt p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.install-prompt-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.install-prompt-primary,
+.install-prompt-secondary {
+  min-height: 44px;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.install-prompt-primary {
+  border: 0;
+  background: var(--accent-color);
+  color: #111;
+}
+
+.install-prompt-secondary {
+  border: 1px solid var(--border-color);
+  background: transparent;
+  color: var(--text-primary);
+}
+
+.install-prompt > .install-prompt-primary {
+  width: 100%;
+  margin-top: 24px;
+}
+
+@keyframes install-prompt-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes install-prompt-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .install-prompt {
+    padding: 30px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .install-prompt-backdrop,
+  .install-prompt {
+    animation: none;
+  }
+}

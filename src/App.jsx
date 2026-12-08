@@ -9,6 +9,7 @@ import Home from "./Pages/Home";
 import About from "./Pages/About";
 import Products from "./Components/Product/Product";
 import ContactCTA from "./Components/ContactCTA/ContactCTA";
+import InstallPrompt from "./Components/InstallPrompt/InstallPrompt";
 
 const renderPage = (page, setPage) => {
   switch (page) {
@@ -92,6 +93,7 @@ function App() {
       </main>
 
       <Footer setPage={setPage} />
+      <InstallPrompt />
 
       {showScrollTop && (
         <button

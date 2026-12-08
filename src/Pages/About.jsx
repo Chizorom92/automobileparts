@@ -287,7 +287,7 @@ export default function About({ setPage }) {
               <figure className="product-image-card">
                 <img
                   src="/images/parts/ele-tyres.png"
-                  alt=""bike tyre
+                  alt="Elefante motorcycle tyre"
                   loading="lazy"
                 />
                 <figcaption>Bike Tyre</figcaption>
